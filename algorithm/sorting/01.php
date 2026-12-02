@@ -1,13 +1,14 @@
-<?php 
-include($_SERVER['DOCUMENT_ROOT'] . '/program/partials/header.php'); 
+<?php
+require_once __DIR__ . '/../../config.php';
+include ROOT_PATH . 'partials/header.php';
 ?>
 
 <div class="container mb-5 mt-3">
     <h2>Bubble Sort Algorithm : O(n2)</h2>
 
     <div class="d-flex justify-content-between mt-3">
-        <a href="http://localhost/program/algorithm/sorting/01.php" class="btn btn-info">Back</a>
-        <a href="http://localhost/program/algorithm/sorting/02.php" class="btn btn-info">Next</a>
+        <a href="<?= BASE_URL ?>algorithm/sorting/01.php" class="btn btn-info">Back</a>
+        <a href="<?= BASE_URL ?>algorithm/sorting/02.php" class="btn btn-info">Next</a>
     </div>
 
 
@@ -96,4 +97,4 @@ include($_SERVER['DOCUMENT_ROOT'] . '/program/partials/header.php');
     <!-- ===================================== Code End =============================================-->
 </div>
 
-<?php include($_SERVER['DOCUMENT_ROOT'] . '/program/partials/footer.php'); ?>
+<?php include ROOT_PATH . 'partials/footer.php'; ?>

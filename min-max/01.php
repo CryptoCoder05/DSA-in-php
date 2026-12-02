@@ -5,8 +5,8 @@ include ROOT_PATH . 'partials/header.php';
 
 <div class="container mb-5 mt-3">
     <h2>Find Leaders in an Array</h2>
-    
-      <div class="d-flex justify-content-between mt-3">
+
+    <div class="d-flex justify-content-between mt-3">
         <a href="<?= BASE_URL ?>min-max/01.php" class="btn btn-info">Back</a>
         <a href="<?= BASE_URL ?>min-max/02.php" class="btn btn-info">Next</a>
     </div>
