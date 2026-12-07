@@ -43,6 +43,7 @@
             <a class="dropdown-item" href="<?= BASE_URL ?>two-pointer/01.php">Two Pointer</a>
             <a class="dropdown-item" href="<?= BASE_URL ?>hash-map/01.php">Hashing</a>
             <a class="dropdown-item" href="<?= BASE_URL ?>min-max/01.php">Min-Max</a>
+            <a class="dropdown-item" href="<?= BASE_URL ?>algorithm/02.php">Greedy Techniques</a>
           </div>
         </li>
 
